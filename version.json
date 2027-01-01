@@ -1,9 +1,9 @@
 {
-  "codigo": 6,
-  "version": "0.2.0",
-  "archivo": "galeria-ultra2-movil-0.2.0.apk",
-  "sha256": "c74a0eaec8c9dfc4afb6f2d2f1dc2bf6e7a3a8c4e49b9f4ca6e7b2be87c07e33",
-  "cambios": "Cambia de esfera sola: una en el trabajo y otra fuera. Está en Esferas, «Según dónde estés».",
+  "codigo": 7,
+  "version": "0.2.1",
+  "archivo": "galeria-ultra2-movil-0.2.1.apk",
+  "sha256": "cad26ba706c1a6648b56eb3407cad69e95c55a5067f4e276dbe798aa7fe7d462",
+  "cambios": "Esfera nueva: Agujas, con fecha, batería, pasos, pulso y el tiempo.",
   "reloj": {
     "codigo": 1004,
     "version": "0.1.4",
