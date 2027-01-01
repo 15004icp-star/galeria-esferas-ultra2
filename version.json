@@ -1,0 +1,14 @@
+{
+  "codigo": 4,
+  "version": "0.1.3",
+  "archivo": "galeria-ultra2-movil-0.1.3.apk",
+  "sha256": "e61c5a29680937c939e41ce8bf3b79e43f074bffb55932ee7da93b2d94417536",
+  "cambios": "«Buscar actualización» descarga e instala las versiones nuevas del móvil y del reloj.",
+  "reloj": {
+    "codigo": 1003,
+    "version": "0.1.3",
+    "archivo": "galeria-ultra2-reloj-0.1.3.apk",
+    "sha256": "0c41932d70cb835e7b416966ca078a8f8696263e8a40644023f52d48b2c3f98f",
+    "cambios": "Las versiones siguientes se pueden recibir desde el móvil."
+  }
+}
