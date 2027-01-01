@@ -1,9 +1,9 @@
 {
-  "codigo": 5,
-  "version": "0.1.4",
-  "archivo": "galeria-ultra2-movil-0.1.4.apk",
-  "sha256": "56651da5b04c2fc462bfa1cd5560db8020ccbc40cf58ab6b2371052c268e6e97",
-  "cambios": "Esfera nueva: Discos, con fecha, batería, pasos y pulso.",
+  "codigo": 6,
+  "version": "0.2.0",
+  "archivo": "galeria-ultra2-movil-0.2.0.apk",
+  "sha256": "c74a0eaec8c9dfc4afb6f2d2f1dc2bf6e7a3a8c4e49b9f4ca6e7b2be87c07e33",
+  "cambios": "Cambia de esfera sola: una en el trabajo y otra fuera. Está en Esferas, «Según dónde estés».",
   "reloj": {
     "codigo": 1004,
     "version": "0.1.4",
