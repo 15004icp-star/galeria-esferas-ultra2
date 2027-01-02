@@ -1,9 +1,9 @@
 {
-  "codigo": 7,
-  "version": "0.2.1",
-  "archivo": "galeria-ultra2-movil-0.2.1.apk",
-  "sha256": "cad26ba706c1a6648b56eb3407cad69e95c55a5067f4e276dbe798aa7fe7d462",
-  "cambios": "Esfera nueva: Agujas, con fecha, batería, pasos, pulso y el tiempo.",
+  "codigo": 8,
+  "version": "0.2.2",
+  "archivo": "galeria-ultra2-movil-0.2.2.apk",
+  "sha256": "62f4198e6541b533707180df7d432fb6fed68776367280dd8527c0d916ceebca",
+  "cambios": "Esfera nueva: Ocaso, con el cielo de Madrid según la hora, fecha, batería, pasos, pulso y el tiempo.",
   "reloj": {
     "codigo": 1004,
     "version": "0.1.4",
